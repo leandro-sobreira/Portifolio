@@ -1,10 +1,10 @@
-import './Default.css';
-import './Footer.css';
+import '../globals.css';
+import styles from './Footer.module.css';
 
 function Footer() {
     return (
     
-        <div className='Footer'>
+        <div className={styles.Footer}>
 
             <p>Criado usando React.js</p>
             <p>Feito Por Leandro Sobreira</p>

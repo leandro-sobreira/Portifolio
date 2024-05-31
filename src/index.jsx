@@ -1,31 +1,19 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './Default.css';
-import './index.css';
-import NavBar from './NavBar';
-import Footer from './Footer';
 import reportWebVitals from './reportWebVitals';
-import Sobre from './Sobre';
-import MyInfo from './MyInfo';
+
+import App from './App.jsx'
+
+//Styles
+import './globals.css';
+import './index.css';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
+
 root.render(
 
   <React.StrictMode>
-
-    <div className='index'>
-
-      <MyInfo />
-
-      <div className='Conteudo'>
-        <NavBar />
-        <Sobre />
-      </div>
-
-    </div>
-    <element />
-
-    <Footer />
+    <App />
   </React.StrictMode>
 );
 

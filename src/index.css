@@ -12,19 +12,3 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
-
-.index{
-  min-height: calc(85vh - 2vw);
-  display: flex;
-  margin: 1vw;
-}
-
-
-.Conteudo{
-  width: 80vw;
-}
-
-
-
-
-
