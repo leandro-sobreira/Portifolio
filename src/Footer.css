@@ -1,0 +1,15 @@
+.Footer{
+    height: 15vh;
+    background-color: #444444;
+    color: white;
+
+    align-self: flex-end;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.Footer *{
+    margin-left: 1vw;
+}
