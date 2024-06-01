@@ -1,7 +1,8 @@
 .Sobre{
+    background-color: var(--background-color);
     min-height: calc(85vh - 2vw);
     display: flex;
-    margin: 1vw;
+    padding: 1vw;
 }  
 
 .Conteudo{
@@ -9,7 +10,7 @@
 }
 
 .page{
-    min-height: calc(73vh - 4vw);
+    min-height: calc(100vh - 15vh - 5vw - 90px);
     background-color: #5f5f5f;
     border-radius: 1vw;
     padding: 1vw;

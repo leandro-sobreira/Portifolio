@@ -7,27 +7,16 @@ import Home from './pages/Home';
 import Sobre from './pages/Sobre';
 
 //Libraries
-import { useState } from 'react';
+import { useState, useContext } from 'react';
 import { BrowserRouter as Router, Routes, Route} from 'react-router-dom';
-
-import NavBar from './components/NavBar'
 
 function App(){
 
-    const [varTestTheme, setvarTestTheme] = useState(localStorage.getItem('theme'))
+    const [Theme, setTheme] = useState(localStorage.getItem('theme'))
 
-    function TestTheme(){
-        setvarTestTheme(localStorage.getItem('theme'))
-    }
-
-    
 
     return(
-        <div className={varTestTheme}>
-
-        <NavBar event={TestTheme} />
-
-        <button onClick={TestTheme}>Test</button>
+        <div className={localStorage.getItem('theme')}>
       
         <Router>
             <Routes>

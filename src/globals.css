@@ -1,18 +1,20 @@
 .light-theme {
-  --background-color: #e3f7e3;
+  --background-color: #a1b4a1;
+  --footer-color: #2a312a;
   --font-color: #000;
   --alt-font-color: #fff;
   --primary-color: #ffffff;
-  --secondary-color: #2f2f2f;
+  --secondary-color: #879e84;
   --accent-color: #52704b; 
 }
 
 .dark-theme {
   --background-color: #292929;
+  --footer-color: #1a1d1a;
   --font-color: #fff;
   --alt-font-color: #000;
   --primary-color: #3a493a;
-  --secondary-color: #2f2f2f;
+  --secondary-color: #2a312a;
   --accent-color: #fff; 
 }
 

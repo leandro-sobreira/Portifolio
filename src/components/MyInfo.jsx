@@ -24,7 +24,7 @@ function MyInfo() {
 
             <a className={styles.CvButton}> <FaDownload /> Baixe meu Cv</a>
             </div>
-        <img src='https://via.placeholder.com/450' className={styles.MyPhoto} />
+        <img src='https://pbs.twimg.com/profile_images/755653517730349056/zk3ACGft_400x400.jpg' className={styles.MyPhoto} />
       </div>
 
     );

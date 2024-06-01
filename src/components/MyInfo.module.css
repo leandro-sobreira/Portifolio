@@ -30,6 +30,7 @@
     height: 12vw;
     background-color: #aaaaaa;
     border-radius: 1vw;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
 }
 
 .MyPages {
@@ -69,4 +70,15 @@
     margin-bottom: 1vw;
     border-radius: 1vw;
     cursor: pointer;
+    transition: .2s;
+    user-select: none;
+}
+
+.CvButton:hover{
+    transform: translate(-5px, -5px);
+    box-shadow: rgba(20, 20, 20, 0.5) 5px 5px;
+}
+.CvButton:active{
+    transform: translate(0);
+    box-shadow: none;
 }

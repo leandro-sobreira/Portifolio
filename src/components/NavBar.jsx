@@ -12,9 +12,9 @@ import { IoMoon } from "react-icons/io5";
 import { IoMdSunny } from "react-icons/io";
 
 //Libraries
-import { useState } from 'react';
+import { useState, useContext } from 'react';
 
-function NavBar(props) {
+function NavBar() {
 
     const [SwitchTheme, setSwitchTheme] = useState(localStorage.getItem('theme'))
 
@@ -27,9 +27,9 @@ function NavBar(props) {
         } else {
             localStorage.setItem('theme', 'dark-theme')
             setSwitchTheme('dark-theme')
-            
         }
-        
+
+        window.location.reload()
 
         console.log(`Theme swap to ${localStorage.getItem('theme')}`)
     }
@@ -62,11 +62,9 @@ function NavBar(props) {
                 </li>
             </ul>
 
-            <p>{SwitchTheme}</p>
-
             <label className={styles.ThemeSwitch}>
                 { SwitchTheme == "light-theme" ? (
-                    <input onClick={Theme props.event} className={styles.CheckBoxDefaut} id="theme" type="checkbox" defaultChecked/>
+                    <input onClick={Theme} className={styles.CheckBoxDefaut} id="theme" type="checkbox" defaultChecked/>
                 ) : (
                     <input onClick={Theme} className={styles.CheckBoxDefaut} id="theme" type="checkbox"/>
                 )}
