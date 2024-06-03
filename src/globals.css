@@ -6,6 +6,10 @@
   --primary-color: #ffffff;
   --secondary-color: #879e84;
   --accent-color: #52704b; 
+
+  --background-home-color: #fff;
+  --background-snake-color: #fff;
+  --background-sobre-color: #fff;
 }
 
 .dark-theme {
@@ -16,6 +20,10 @@
   --primary-color: #3a493a;
   --secondary-color: #2a312a;
   --accent-color: #fff; 
+
+  --background-home-color: #3a493a;
+  --background-snake-color: #3a493a;
+  --background-sobre-color: #3a493a;
 }
 
 *{

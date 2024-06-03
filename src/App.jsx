@@ -5,6 +5,7 @@ import './index.css';
 //Pages
 import Home from './pages/Home';
 import Sobre from './pages/Sobre';
+import Snake from './pages/Snake';
 
 //Libraries
 import { useState, useContext } from 'react';
@@ -22,6 +23,7 @@ function App(){
             <Routes>
             <Route path='/' element={<Home/>} />
             <Route path='/Sobre' element={<Sobre/>} />
+            <Route path='/Snake' element={<Snake/>} />
             </Routes>
         </Router>
     </div>

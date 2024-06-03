@@ -11,14 +11,14 @@ function Home() {
     return (
 
         <>
-            <div className={styles.Home}>
+            <div className={styles.Page}>
 
                 <MyInfo />
 
                 <div className={styles.Conteudo}>
-                    <NavBar />
+                    <NavBar selected='Home' />
 
-                    <div className={styles.page}>
+                    <div className={styles.Home}>
                         <h1>Home</h1>
                         <p>Conteudo Home</p>
                     </div>

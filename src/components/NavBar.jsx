@@ -8,13 +8,14 @@ import '../globals.css';
 //Icons
 import { FaHome } from "react-icons/fa";
 import { MdOutlineQuestionMark } from "react-icons/md";
+import { VscSnake } from "react-icons/vsc";
 import { IoMoon } from "react-icons/io5";
 import { IoMdSunny } from "react-icons/io";
 
 //Libraries
-import { useState, useContext } from 'react';
+import { useState } from 'react';
 
-function NavBar() {
+function NavBar({selected}) {
 
     const [SwitchTheme, setSwitchTheme] = useState(localStorage.getItem('theme'))
 
@@ -40,25 +41,25 @@ function NavBar() {
 
             <ul className={styles.list}>
                 <li className={styles.item}>
-                    <a className={styles.icon} href="/"><FaHome /></a>
+                    <a className={styles.icon} id={`${selected == 'Home' ? styles.selecHome : ''}`} href="/"><FaHome /></a>
                 </li>
                 <li className={styles.item}>
-                    <a className={styles.icon} href="/Sobre"><MdOutlineQuestionMark /></a>
+                    <a className={styles.icon} id={`${selected == 'Snake' ? styles.selecSnake : ''}`}  href="/Snake"><VscSnake /></a>
+                </li>
+                {/*<li className={styles.item}>
+                    <a className={styles.icon}  href="/Sobre"><MdOutlineQuestionMark /></a>
                 </li>
                 <li className={styles.item}>
-                    <a className={styles.icon} href="/Sobre"><MdOutlineQuestionMark /></a>
+                    <a className={styles.icon}  href="/Sobre"><MdOutlineQuestionMark /></a>
                 </li>
                 <li className={styles.item}>
-                    <a className={styles.icon} href="/Sobre"><MdOutlineQuestionMark /></a>
+                    <a className={styles.icon}  href="/Sobre"><MdOutlineQuestionMark /></a>
                 </li>
                 <li className={styles.item}>
-                    <a className={styles.icon} href="/Sobre"><MdOutlineQuestionMark /></a>
-                </li>
-                <li className={styles.item}>
-                    <a className={styles.icon} href="/Sobre"><MdOutlineQuestionMark /></a>
-                </li>
-                <li className={styles.item}>
-                    <a className={styles.icon} href="/Sobre"><MdOutlineQuestionMark /></a>
+                    <a className={styles.icon}  href="/Sobre"><MdOutlineQuestionMark /></a>
+                </li>*/}
+                <li className={styles.item}> 
+                    <a className={styles.icon} id={`${selected == 'Sobre' ? styles.selecSobre : ''}`} href="/Sobre"><MdOutlineQuestionMark /></a>
                 </li>
             </ul>
 

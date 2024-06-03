@@ -44,6 +44,7 @@
   box-shadow: rgba(20, 20, 20, 0.2) 3px 3px;
 
 }
+
 .icon:active{
   background-color: #999; 
   transform: scale(0.8); 
@@ -150,4 +151,33 @@
 
 .ThemeSwitch:active{
   transform: scale(0.9);
+}
+
+.list:hover > :not(:hover){
+
+  .icon{
+    opacity: 0.8;    
+    transform: scale(.9);
+  }
+
+  #selecHome, #selecSobre, #selecSnake{
+    transform: scale(1);
+    background-color: var(--secondary-color); 
+  }
+  
+}
+
+#selecHome{
+  transform: scale(1.15);
+  background-color: #356335;
+}
+
+#selecSnake{
+  transform: scale(1.15);
+  background-color: #356335;
+}
+
+#selecSobre{
+  transform: scale(1.15);
+  background-color: #356335;
 }

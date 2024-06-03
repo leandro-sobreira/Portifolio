@@ -1,0 +1,18 @@
+.Page{
+    background-color: var(--background-color);
+    min-height: calc(85vh - 2vw);
+    display: flex;
+    padding: 1vw;
+  }
+  
+  .Conteudo{
+      width: 80vw;
+  }
+  
+  .Snake{
+    min-height: calc(100vh - 15vh - 5vw - 90px);
+    background-color: var(--background-snake-color);
+    border-radius: 1vw;
+    padding: 1vw;
+    color: var(--font-color);
+  }

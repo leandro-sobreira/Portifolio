@@ -29,14 +29,14 @@ function Sobre() {
     return (
 
         <>
-            <div className={styles.Sobre}>
+            <div className={styles.Page}>
 
                 <MyInfo />
 
                 <div className={styles.Conteudo}>
-                    <NavBar />
+                    <NavBar selected='Sobre' />
 
-                    <div className={styles.page}>
+                    <div className={styles.Sobre}>
                         <h1>Sobre</h1>
                         <p>Conteudo Sobre</p>
 
